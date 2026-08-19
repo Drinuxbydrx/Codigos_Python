@@ -1,14 +1,24 @@
 # Codigos Python - Pentesting Web
-Repositorio enfocado en la aplicacion del lenguaje Python para la solucion de diferentes problemas de seguridad y pentesting web. Aqui encontraras scripts desarrollados para resolver laboratorios como las vulnerabilidades SQL Injection de PortSwigger y otras herramientas automatizadas para auditorias web
+Principalmente en este repositorio se busca poner en practica los fundamentos de programacion orientada a objetos junto con arquitectura limpia y patrones de diseño.Ya que este tipo de metodologia puede ser aplicada a cualquier entorno donde uno desee programar.
+El area donde se eligio aplicar estos patrones es en el area de cyberseguridad por eso se realizaron diferente tipo de soluciones a los problemas propuestos por la plataforma portswingger en la seccion SQLI.
+ 
 
-## 🚀 Contenido del Repositorio
+## 🚀 EvoluciOn y Contenido del Repositorio
 
-📁 Sqli_Union 
+### 📁 `Sqli_Union`
+
+* **Ejercicio 1 — POO:**
+  Implementacion inicial orientada a objetos. Enfocada en la resolucion funcional del laboratorio sin aplicar capas de separacion ni arquitectura limpia.
+  
+* **Ejercicio 2 — POO:**
+  Mejora en el diseño POO. Se aplica una abstraccion basica del principio de Responsabilidad unica
+
+* **Ejercicio 3 — Arquitectura Limpia y Patron Strategy :**
+  Implementacion completa aplicando **Clean Architecture** y el patron de diseño **Strategy**. 
 
 ## 📦 Prerrequisitos e Instalacion
 
 Cada ejercicio o script puede requerir librerias especificas de Python como requests o beautifulsoup4. Se recomienda encarecidamente utilizar un entorno virtual (venv) independiente para cada ejercicio para evitar conflictos de dependencias.
-
 
 1. Clonar el repositorio
 ```bash
@@ -38,7 +48,9 @@ Ejercicio 1 solo requiere
 ```bash
 pip install requests
 ```
-Ejercicio 2 solo requiere
+Ejercicio 2 y 3 solo requiere
 ```bash
 pip install requests beautifulsoup4
+
+pip install requests
 ```
